@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+opencv-python
+mediapipe
+numpy
+pydantic
+pydantic-settings
+psutil
+pytest
+pytest-asyncio
+httpx
+ruff
